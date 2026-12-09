@@ -1,6 +1,6 @@
 {
-  "name": "Project Lucy – Puppy Tracker",
-  "short_name": "Lucy",
+  "name": "Biscuit Daily – Puppy Tracker",
+  "short_name": "Biscuit Daily",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

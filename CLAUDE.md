@@ -1,6 +1,6 @@
-# Project Lucy – Puppy Tracker
+# Biscuit Daily – Puppy Tracker
 
-Static site (plain HTML/CSS/JS, no build step) on GitHub Pages: https://tommynanto.github.io/project-lucy/
+Static site (plain HTML/CSS/JS, no build step) on GitHub Pages: https://tommynanto.github.io/biscuit-daily/
 Data in Supabase (anonymous sign-in + Row Level Security). The owner publishes by uploading changed files through the GitHub website, so every change must end with a list of exactly which files to upload and where.
 
 ## Rules for every change

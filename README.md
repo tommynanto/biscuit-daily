@@ -1,4 +1,4 @@
-# Project Lucy – Puppy Tracker
+# Biscuit Daily – Puppy Tracker
 
 A shared, phone-friendly log of a puppy's potty breaks and meals for one household.
 
@@ -25,21 +25,21 @@ Put both values in [`js/config.js`](js/config.js). These are safe to commit: the
 
 ### 3. GitHub Pages
 
-1. Create a repo named `project-lucy` and push these files to `main`.
+1. Create a repo named `biscuit-daily` and push these files to `main`.
 2. Repo **Settings → Pages → Build and deployment**: Source **Deploy from a branch**, branch **main**, folder **/ (root)**.
-3. After a minute the site is at `https://YOUR-USERNAME.github.io/project-lucy/`.
+3. After a minute the site is at `https://YOUR-USERNAME.github.io/biscuit-daily/`.
 
 ## Using it
 
 - **First person:** open the site → *Start a new household* → household name, PIN, puppy, your name.
-- **Everyone else:** open the site → *Join a household* → same household name + PIN, plus their own name.
+- **Everyone else:** open the site → *Join an existing household* → same household name + PIN, plus their own name.
 - On iPhone, open the site in Safari → Share → **Add to Home Screen**. The home-screen app keeps its own sign-in, so join from inside it once.
 - If a phone gets signed out (new phone, cleared browser data), just join again with the name + PIN.
 - The PIN is visible to members under the ⚙︎ on the Today screen.
 
 ## Demo mode
 
-**Try the demo** on the welcome screen (or link straight to `https://tommynanto.github.io/project-lucy/?demo`) opens a made-up week for a puppy called Biscuit. It runs entirely in the visitor's browser from `js/demo-db.js`: nothing is sent to Supabase, and every visit starts from the same clean week.
+**Try the demo** on the welcome screen (or link straight to `https://tommynanto.github.io/biscuit-daily/?demo`) opens a made-up week for a puppy called Biscuit. It runs entirely in the visitor's browser from `js/demo-db.js`: nothing is sent to Supabase, and every visit starts from the same clean week.
 
 ## Running locally
 
