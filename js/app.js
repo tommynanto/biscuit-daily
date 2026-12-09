@@ -8,7 +8,7 @@ import { computeInsights, peeRhythm } from './insights.js';
 import { openSheet } from './sheet.js';
 import { retrieverSketch } from './logo.js';
 
-// Demo mode (…/project-lucy/?demo): same app, but data comes from demo-db.js in memory.
+// Demo mode (…/biscuit-daily/?demo): same app, but data comes from demo-db.js in memory.
 // Nothing touches Supabase, and every visit starts from the same clean week.
 const DEMO = new URLSearchParams(location.search).has('demo');
 const db = DEMO ? demoDb : realDb;
@@ -16,7 +16,7 @@ const db = DEMO ? demoDb : realDb;
 const app = document.getElementById('app');
 const DAYS_LOADED = 30;
 // Shown at the bottom of every screen. Bump this when you publish an update.
-const VERSION = '1.9';
+const VERSION = '2.1';
 const versionTag = `<p class="version">Version ${VERSION}</p>`;
 
 const state = {
@@ -465,7 +465,7 @@ function welcomeView() {
   return `
     <div class="welcome">
       <div class="brand">${retrieverSketch()}</div>
-      <h1>Project Lucy</h1>
+      <h1>Biscuit Daily</h1>
       <p class="muted">Puppy Tracker · a shared log of your puppy's potty breaks, meals and crate time.</p>
       <a class="btn primary big demo-cta" href="?demo">Try the demo ${icon('arrow_forward')}</a>
       <p class="demo-note">See a week with Biscuit, a made-up puppy.</p>
@@ -564,7 +564,7 @@ setInterval(refresh, 60000);
 setInterval(() => document.querySelectorAll('[data-since]').forEach(el => { el.textContent = elapsed(el.dataset.since); }), 15000);
 
 async function boot() {
-  // Shareable shortcut: …/project-lucy/#demo → …/project-lucy/?demo
+  // Shareable shortcut: …/biscuit-daily/#demo → …/biscuit-daily/?demo
   if (location.hash === '#demo') return location.replace(`${location.pathname}?demo`);
   if (DEMO) demoDb.reset();
   if (!db.configured) {
